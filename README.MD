@@ -1,0 +1,3 @@
+Built a responsive Food Recipe web app in vanilla JavaScript that fetches and displays recipes in real time from a public food API based on user-entered ingredients.
+Implemented dynamic DOM rendering to display search results as a meal list, with a modal view for detailed recipe instructions and ingredients.
+Designed an interactive UI with search, meal-list rendering, and a closeable detail modal using HTML, CSS, and JavaScript.
